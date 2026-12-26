@@ -51,7 +51,16 @@ Twofold is a free, open-source creative idea-generation platform that combines t
 
 ## Screenshots
 
-<!-- Screenshots will be added from the live GitHub Pages deployment -->
+### Desktop Generator (Light Mode)
+![Twofold desktop two-word generator in light mode](docs/screenshots/desktop-generator.png)
+
+### Saved Library & Completed Challenges (Dark Mode)
+![Twofold saved ideas library in dark mode](docs/screenshots/desktop-dark-library.png)
+
+### Mobile Responsive View
+<p align="center">
+  <img src="docs/screenshots/mobile-generator.png" alt="Twofold mobile generator view" width="320" />
+</p>
 
 ---
 
@@ -118,6 +127,7 @@ To deploy your own fork:
 Twofold/
 ├── .github/workflows/
 │   └── deploy.yml              # Automated test, build & Pages deploy workflow
+├── docs/screenshots/           # Verified live app screenshots
 ├── public/
 │   └── favicon.svg             # Custom geometric Twofold emblem
 ├── src/
